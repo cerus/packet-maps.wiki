@@ -6,6 +6,8 @@ This is a W.I.P
 
 The `DrawAdapter` is used the draw stuff onto maps. You can fill rectangles, draw lines, set individual pixels or even draw whole images using the DrawAdapter.
 
+You can obtain a `DrawAdapter` by using the `DrawAdapterFactory`: `DrawAdapter drawAdapter = new DrawAdapterFactory().makeAdapter();`
+
 ## The NmsAdapter class
 
 The `NmsAdapter` is mainly used for version specific operations. Most of its methods probably aren't that useful for you, but it contains two very convenient methods: the `matchRgb(int r, int g, int b)` method and the `matchColor(byte color)` method.
@@ -23,6 +25,8 @@ drawAdapter.fillRect(10, 10, 50, 20, blue);
 Color color = nmsAdapter.matchColor(blue);
 System.out.printf("Map color %d = R %d, G %d, B %d%n", blue, color.getRed(), color.getGreen(), color.getBlue());
 ```
+
+You can obtain a `NmsAdapter` by using the `NmsAdapterFactory`: `NmsAdapter nmsAdapter = new NmsAdapterFactory().makeAdapter();`
 
 ## The FakeMap class
 
