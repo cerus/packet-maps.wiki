@@ -1,1 +1,2 @@
-Content
+- [Installation](https://github.com/cerus/packet-maps/wiki/Installation)
+- [Usage](https://github.com/cerus/packet-maps/wiki/Usage)
