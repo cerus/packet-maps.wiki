@@ -1,2 +1,6 @@
 - [Installation](https://github.com/cerus/packet-maps/wiki/Installation)
 - [Usage](https://github.com/cerus/packet-maps/wiki/Usage)
+  - [DrawAdapter](https://github.com/cerus/packet-maps/wiki/Usage#the-drawadapter-class)
+  - [NmsAdapter](https://github.com/cerus/packet-maps/wiki/Usage#the-nmsadapter-class)
+  - [FakeMap](https://github.com/cerus/packet-maps/wiki/Usage#the-fakemap-class)
+  - [MapScreen](https://github.com/cerus/packet-maps/wiki/Usage#the-mapscreen-class)
